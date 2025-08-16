@@ -1,0 +1,53 @@
+{
+  "name": "hibbi4-creative-suite",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Suite complète d'outils créatifs alimentés par l'intelligence artificielle",
+  "keywords": ["IA", "intelligence artificielle", "génération d'images", "manga", "créatif", "art", "Stable Diffusion", "HIBBI4"],
+  "author": "HIBBI4 Team",
+  "license": "MIT",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "export": "next export",
+    "deploy": "vercel --prod",
+    "deploy:preview": "vercel",
+    "type-check": "tsc --noEmit",
+    "clean": "rimraf .next out",
+    "setup": "npm install && npm run build",
+    "test": "npm run type-check && npm run lint"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "next": "^13.4.0",
+    "jspdf": "^2.5.1",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "@types/node": "^20.0.0",
+    "@supabase/supabase-js": "^2.38.0",
+    "@supabase/auth-ui-react": "^0.4.6",
+    "@supabase/auth-ui-shared": "^0.1.8"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "^13.4.0",
+    "@typescript-eslint/eslint-plugin": "^5.0.0",
+    "@typescript-eslint/parser": "^5.0.0"
+  },
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=8.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/your-username/hibbi4-creative-suite.git"
+  },
+  "bugs": {
+    "url": "https://github.com/your-username/hibbi4-creative-suite/issues"
+  },
+  "homepage": "https://your-app.vercel.app"
+}
